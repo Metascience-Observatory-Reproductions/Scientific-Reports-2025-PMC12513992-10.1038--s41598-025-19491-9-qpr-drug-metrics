@@ -1,0 +1,14 @@
+row,Compound,R²,RMSE,MAPE (%)
+1,Aprepitant,0.894,0.102,2.41
+2,Tamsulosin,0.946,0.117,1.76
+3,Codeine phosphate,0.926,0.143,1.6
+4,Repaglinide,0.914,0.132,2.92
+5,Dutasteride,0.874,0.115,2.95
+6,Morphine sulfate,0.874,0.153,2.71
+7,Fexofenadine hydrochloride,0.865,0.097,1.96
+8,Riluzole,0.938,0.115,1.65
+9,Gefitinib hydrochloride,0.914,0.124,2.53
+10,Dasarinib monohydrate,0.924,0.135,2.16
+11,Paclitaxel,0.862,0.174,1.68
+12,Ibrutinib,0.947,0.104,2.24
+13,Sorafenib tosylate,0.935,0.142,1.55
